@@ -1,6 +1,6 @@
 [versions]
 libphonenumber = "9.0.44"
-sentry = "8.66.0"
+sentry = "8.67.0"
 rewrite = "8.90.4"
 jsonassert = "1.5.3"
 assertj = "3.27.7"
